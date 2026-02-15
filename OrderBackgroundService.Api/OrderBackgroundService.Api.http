@@ -1,0 +1,9 @@
+@OrderBackgroundService.Api_HostAddress = https://localhost:7166
+
+POST {{OrderBackgroundService.Api_HostAddress}}/api/orders
+Content-Type: application/json 
+{
+  "totalAmount": 150
+}
+
+###

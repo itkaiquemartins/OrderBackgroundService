@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OrderBackgroundService.Api/OrderBackgroundService.Api.csproj" />
+  <Project Path="OrderBackgroundService.Application/OrderBackgroundService.Application.csproj" Id="fc596b74-cdd9-4ed9-a30c-3dd8ebcc0b8f" />
+  <Project Path="OrderBackgroundService.Domain/OrderBackgroundService.Domain.csproj" Id="127511f6-e067-4708-8c3a-035b7d578494" />
+  <Project Path="OrderBackgroundService.Infrastructure/OrderBackgroundService.Infrastructure.csproj" Id="9310de16-d60b-4b74-9c15-765ec909b74a" />
+</Solution>
